@@ -43,3 +43,5 @@ const getName = async (req, res) => {
 module.exports = { signup, login, getName }
 
 <!-- Updated: 2024-03-14T10:03:00.312077 -->
+
+<!-- Updated: 2024-03-29T14:14:00.312077 -->
